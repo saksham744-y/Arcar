@@ -1,9 +1,9 @@
 {
   "_help": "Edit this file to control the apps and the counts on the Arcar site. Logos must be image files stored in the img folder.",
   "stats": {
-    "apps": null,
-    "live": null,
-    "platforms": null
+    "apps": 4,
+    "live": 4,
+    "platforms": 4
   },
   "apps": [
     {
