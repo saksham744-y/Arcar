@@ -1,0 +1,60 @@
+{
+  "_help": "Edit this file to control the apps and the counts on the Arcar site. Logos must be image files stored in the img folder.",
+  "stats": {
+    "apps": null,
+    "live": null,
+    "platforms": null
+  },
+  "apps": [
+    {
+      "name": "Cathodads",
+      "show": true,
+      "category": "Advertising",
+      "status": "Live",
+      "platforms": ["Web"],
+      "logo": "img/cathodads.png",
+      "text": "Hosts ads and delivers them for advertisers and developers.",
+      "links": [
+        { "label": "Open site", "url": "https://sakshamy.pythonanywhere.com/" }
+      ]
+    },
+    {
+      "name": "GetPaid",
+      "show": true,
+      "category": "Rewards",
+      "status": "Live",
+      "platforms": ["Web", "Edge extension"],
+      "logo": "img/getpaid.png",
+      "text": "A browser extension that pays you real money for each search you make.",
+      "links": [
+        { "label": "Website", "url": "https://getpaidweb.netlify.app/" },
+        { "label": "Edge extension", "url": "https://microsoftedge.microsoft.com/addons/detail/getpaid/dplkopfokchippflkkefcaifdijpahfb" }
+      ]
+    },
+    {
+      "name": "Converter Lab",
+      "show": true,
+      "category": "Tools",
+      "status": "Live",
+      "platforms": ["Web"],
+      "logo": "img/converter_lab.png",
+      "text": "An advanced tool for converting files.",
+      "links": [
+        { "label": "Open site", "url": "https://saksham744-y.github.io/" }
+      ]
+    },
+    {
+      "name": "Daybreak",
+      "show": true,
+      "category": "Productivity",
+      "status": "Live",
+      "platforms": ["Web", "Android"],
+      "logo": "img/daybreak.png",
+      "text": "An AI planner that turns your list into daily tasks.",
+      "links": [
+        { "label": "Website", "url": "https://saksham07-y.github.io/Daybreak_compose/" },
+        { "label": "Android app", "url": "https://github.com/saksham07-y/Daybreak_compose/releases/tag/v3.0" }
+      ]
+    }
+  ]
+}
