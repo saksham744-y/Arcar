@@ -1,9 +1,9 @@
 {
   "_help": "Edit this file to control the apps and the counts on the Arcar site. Logos must be image files stored in the img folder.",
   "stats": {
-    "apps": 4,
-    "live": 4,
-    "platforms": 4
+    "apps": 5,
+    "live": 5,
+    "platforms":5
   },
   "apps": [
     {
@@ -40,7 +40,7 @@
       "logo": "img/converter_lab.png",
       "text": "An advanced tool for converting files.",
       "links": [
-        { "label": "Open site", "url": "https://saksham744-y.github.io/" }
+        { "label": "Open site", "url": "https://converterlab.me/" }
       ]
     },
     {
@@ -54,6 +54,18 @@
       "links": [
         { "label": "Website", "url": "https://saksham07-y.github.io/Daybreak_compose/" },
         { "label": "Android app", "url": "https://github.com/saksham07-y/Daybreak_compose/releases/tag/v3.0" }
+      ]
+    },
+     {
+      "name": "Highway Rush",
+      "show": true,
+      "category": "Game",
+      "status": "Live",
+      "platforms": ["Web"],
+      "logo": "img/highway-.png",
+      "text": "A fun game to drive accross",
+      "links": [
+        { "label": "Open site", "url": "https://game.converterlab.me/" }
       ]
     }
   ]
