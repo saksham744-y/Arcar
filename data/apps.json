@@ -65,7 +65,7 @@
       "logo": "img/highway-.png",
       "text": "A fun game to drive accross",
       "links": [
-        { "label": "Open site", "url": "https://game.arcar.linkpc.net/" }
+        { "label": "Game site", "url": "https://game.arcar.linkpc.net/" }
       ]
     }
   ]
